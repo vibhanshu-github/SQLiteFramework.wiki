@@ -70,49 +70,50 @@ Step 5: Making Advance and more Complicated Selection.
 
 SQLiteFramework provides you with a set of Classes and method to build advance selection Processes, like:-
 
-SelectionBuilder: SelectionBuilder class provides you a set of method to build complicated and advance selection conditions. Note: Except Build Method All Methods in SelectionBuilder returns a SelectionBuilder object, so that you can chain a long method calls.
+# SelectionBuilder: 
+SelectionBuilder class provides you a set of method to build complicated and advance selection conditions. Note: Except Build Method All Methods in SelectionBuilder returns a SelectionBuilder object, so that you can chain a long method calls.
 
-Methods available are:-
+# Methods available are:-
 
-Where(string) 
-IsLessThan(string) 
-IsLessThanEqualsTo(string) 
-IsEqualsTo(string) 
-IsNotEqualsTo(string) 
-IsCaseEqualsTo(string) //For String Comparison 
-IsCaseNotEqualsTo(string) //For String Comparison 
-IsGreaterThan(string) 
-IsGreaterThanEqualsTo(string) 
-And(string) 
-Or(string) 
-Not([Optional string]) 
-Like(string) 
-Glob(string) 
-Exists(string subQuery) 
-Between(int,int) 
-In(string) 
-Limit(int)
-
+* ### Where(string) 
+* ### IsLessThan(string) 
+* ### IsLessThanEqualsTo(string) 
+* ### IsEqualsTo(string) 
+* ### IsNotEqualsTo(string) 
+* ### IsCaseEqualsTo(string) //For String Comparison 
+* ### IsCaseNotEqualsTo(string) //For String Comparison 
+* ### IsGreaterThan(string) 
+* ### IsGreaterThanEqualsTo(string) 
+* ### And(string) 
+* ### Or(string) 
+* ### Not([Optional string]) 
+* ### Like(string) 
+* ### Glob(string) 
+* ### Exists(string subQuery) 
+* ### Between(int,int) 
+* ### In(string) 
+* ### Limit(int)
+etc.
 Selection Builder also provides a way to pass Parameter to these functions, to prevent SQL injection. example:
 
-SelectionBuilder sb=new SelectionBuilder().Where("ID") 
-                                            .IsGreaterThanEqualsTo("@id") 
-                                            .AddParams("@id",4 //This value maybe dynamic or input from user) 
-                                            .Build();
+### SelectionBuilder sb=new SelectionBuilder().Where("ID") 
+###                                             .IsGreaterThanEqualsTo("@id") 
+###                                             .AddParams("@id",4 //This value maybe dynamic or input from user) 
+###                                             .Build();
 
-List List=StudentModel.Select(sb); // This will give you all the records with ID > 4 from StudentModel table.
+### List List=StudentModel.Select(sb); // This will give you all the records with ID > 4 from StudentModel table.
 
 You can also pass a dictionary of parameter to the SelectionBuilder object and it will automatically choose the required ones.
 
-Dictionary<string,string> params=new Dictionary<string,string>(); 
-params.Add("@id",4);
-params.Add("@age",20);
+### Dictionary<string,string> params=new Dictionary<string,string>(); 
+### params.Add("@id",4);
+### params.Add("@age",20);
 
-SelectionBuilder sb=new SelectionBuilder().Where("ID") 
-                                            .IsGreaterThanEqualsTo("@id") 
-                                            .And("Age") 
-                                            .IsLessThan("@age") 
-                                            .SetParams(params) 
-                                            .Build();
+### SelectionBuilder sb=new SelectionBuilder().Where("ID") 
+###                                             .IsGreaterThanEqualsTo("@id") 
+###                                             .And("Age") 
+###                                             .IsLessThan("@age") 
+###                                             .SetParams(params) 
+###                                             .Build();
 
 Note: You must set the parameters before you build the SelectionBuilder object, else you'll get a SQLiteException when selecting using this SelectionBuilder object.
