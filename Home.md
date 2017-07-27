@@ -1,4 +1,4 @@
-Welcome to SQLiteFramework Wiki!
+Welcome to **SQLiteFramework** Wiki!
 
 Create Databases and Tables dynamically just by extending SQLiteModel class and applying proper Attributes. No query Generation Whatsoever. It uses MVC Architecture based Approach, And provides a effective way to create persistent Models.
 
@@ -12,36 +12,52 @@ Step 2: Create a Project SQLiteFrameworkDemo Step 3: Create a StudentModel.cs fi
 
 ---------------------------------------------------StudentModel.cs-----------------------------------------------------
 `
-using SQLiteFramework; namespace SQLiteFrameworkDemo { class StudentModel : SQLiteModel { [Field] [PrimaryKey, AutoIncrement] public ulong ID { get; set; }
+### using SQLiteFramework; namespace SQLiteFrameworkDemo { class StudentModel : SQLiteModel { [Field] [PrimaryKey, AutoIncrement] public ulong ID { get; set; }
 
-    [Field]
-    [NotNull]
-    public string Name { get; set; } = "Unknown";// A NotNull Attributed Property can't be null else SQLiteException will be thrown. 
+###     [Field]
+###     [NotNull]
+###     public string Name { get; set; } = "Unknown";// A NotNull Attributed Property can't be null else SQLiteException will be thrown. 
 
-    [Field]
-    [Default(true)]
-    public bool Gender { get; set; }
+###     [Field]
+###     [Default(true)]
+###     public bool Gender { get; set; }
 
-    [Field]
-    public int Age { get; set; }
+###     [Field]
+###     public int Age { get; set; }
 
-    [Field]
-    [Unique]
-    public ulong PhoneNumber { get; set; }
+###     [Field]
+###     [Unique]
+###     public ulong PhoneNumber { get; set; }
 
-    //Since the Oject are being created Using Reflection a Default Constructor in Required.
-    public StudentModel() { }
-}
-}
+###     //Since the Oject are being created Using Reflection a Default Constructor in Required.
+###     public StudentModel() { }
+### }
+### }
 `
 
 Step 4: Create Another Class MainProgram.cs
 
 ------------------------------------------------------MainProgram.cs-------------------------------------------------------
 `
-using System; using System.Collections.Generics;
+### using System;
+### using System.Collections.Generics;
 
-namespace SQLiteFrameworkDemo { public class MainProgram { public static void Main(String[] args) { StudentModel Someone = new StudentModel(); Someone.Name = "Someone"; Someone.Age = 30; Someone.PhoneNumber = (ulong)new Random().Next(); bool status = StudentModel.Insert(Someone); this.Grid.DataContext = Someone; if (status) { List list = StudentModel.All(); foreach (StudentModel item in list) { Console.WriteLine(item.ID + "|" + item.Name + "|" + item.Age + "|" + item.Gender + "|" + item.PhoneNumber);//printing All the aquired rows one by one. } } } } }
+### namespace SQLiteFrameworkDemo
+### {
+###     public class MainProgram
+###     {
+###         public static void Main(String[] args)
+###         {
+###             StudentModel Someone = new StudentModel(); Someone.Name = "Someone"; Someone.Age = 30; Someone.PhoneNumber = (ulong)new Random().Next(); bool status = StudentModel.Insert(Someone); this.Grid.DataContext = Someone; if (status)
+###             {
+###                 List list = StudentModel.All(); foreach (StudentModel item in list)
+###                 {
+###                     Console.WriteLine(item.ID + "|" + item.Name + "|" + item.Age + "|" + item.Gender + "|" + item.PhoneNumber);//printing All the aquired rows one by one. 
+###                 }
+###             }
+###         }
+###     }
+### }
 `
 Step 5: Making Advance and more Complicated Selection.
 
@@ -51,7 +67,10 @@ SelectionBuilder: SelectionBuilder class provides you a set of method to build c
 
 Methods available are:-
 
-Where(string) IsLessThan(string) IsLessThanEqualsTo(string) IsEqualsTo(string) IsNotEqualsTo(string) IsCaseEqualsTo(string) //For String Comparison IsCaseNotEqualsTo(string) //For String Comparison IsGreaterThan(string) IsGreaterThanEqualsTo(string) And(string) Or(string) Not([Optional string]) Like(string) Glob(string) Exists(string subQuery) Between(int,int) In(string) Limit(int)
+Where(string) 
+IsLessThan(string) 
+IsLessThanEqualsTo(string) 
+IsEqualsTo(string) IsNotEqualsTo(string) IsCaseEqualsTo(string) //For String Comparison IsCaseNotEqualsTo(string) //For String Comparison IsGreaterThan(string) IsGreaterThanEqualsTo(string) And(string) Or(string) Not([Optional string]) Like(string) Glob(string) Exists(string subQuery) Between(int,int) In(string) Limit(int)
 
 Selection Builder also provides a way to pass Parameter to these functions, to prevent SQL injection. example:
 
