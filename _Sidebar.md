@@ -14,9 +14,9 @@
             * Conditions
             * SelectionBuilder
     ### Atrributes
-    * Field
-    * PrimaryKey
-    * Unique
-    * NotNull
-    * AutoIncrement
-    * [Default](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Home/)
+    * [Field](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Field/)
+    * [PrimaryKey](https://github.com/vibhanshu-github/SQLiteFramework/wiki/PrimaryKey/)
+    * [Unique](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Unique/)
+    * [NotNull](https://github.com/vibhanshu-github/SQLiteFramework/wiki/NotNull/)
+    * [AutoIncrement](https://github.com/vibhanshu-github/SQLiteFramework/wiki/AutoIncrement/)
+    * [Default](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Default/)
