@@ -1,3 +1,4 @@
+# Documentation
 # Namespaces:
 * SQLiteFramework
 
