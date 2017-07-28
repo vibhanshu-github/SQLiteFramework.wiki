@@ -19,6 +19,11 @@ When a property is marked with Default Attribute, a default value gets associate
         ...
         ...
         */
+
+        [Field]
+        [Default("someone")]
+        public string Name { get; set; }
+
         [Field]
         [Default(true)]
         public bool Gender { get; set; }
