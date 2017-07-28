@@ -10,13 +10,13 @@ Create Databases and Tables dynamically just by extending SQLiteModel class and 
     * private
     * protected
     * public
-        * SQLiteModel
+        * [SQLiteModel](https://github.com/vibhanshu-github/SQLiteFramework/wiki/SQLiteModel/)
             * Private        
             * Protected
-                * Adapter
+                * [Adapter](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Adapter/)
             * Public
-                * Conditions
-                * SelectionBuilder
+                * [Conditions](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Conditions/)
+                * [SelectionBuilder](https://github.com/vibhanshu-github/SQLiteFramework/wiki/SelectionBuilder/)
         ### Atrributes
         * [Field](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Field/)
         * [PrimaryKey](https://github.com/vibhanshu-github/SQLiteFramework/wiki/PrimaryKey/)
