@@ -13,3 +13,7 @@ UseDatabase(string DBName).
 
 # UseDatabase(string DBName)
 Switch's the currently selected database to the given database. If the given database does not Exists, It'll create a new one With the same name that is passed as parameter.
+
+## Note:
+
+**UseDatabase(string):void** must be called before any other database operation method is called. This method sets the Database that is to be used for all further operation.
