@@ -1,9 +1,9 @@
-# Default
+# Field
 
 **Syntax:**
 ```cs
 [AttributeUsage(AttributeTargets.Property)]
-public class Default : System.Attribute
+public class Field : System.Attribute
 ```
 
 **Description:**
