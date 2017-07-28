@@ -5,6 +5,8 @@ The **SQLiteModel** contains two method for this purpose:-
 Takes a backup of the currently selected database to the given file. If the file already exists, it gets overwritten.
 
 # Restore(string file)
+Before Restore Could be called the current Database Connection Must be dropped via **Dispose()** method call.
+You can check the current connection status using **IsDisposed** Property.
 Restores the file's content to the selected Database. The Database currently selected is overwritten.
 To prevent data loss from the current Database Switch the currently selected Database by calling:
 UseDatabase(string DBName).
