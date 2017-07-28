@@ -99,7 +99,7 @@ Selection Builder also provides a way to pass Parameter to these functions, to p
 
 ### SelectionBuilder sb=new SelectionBuilder().Where("ID") 
 ###                                             .IsGreaterThanEqualsTo("@id") 
-###                                             .AddParams("@id",4 //This value maybe dynamic or input from user) 
+###                                             .AddParams("@id",4 /*This value maybe dynamic or input from user*/) 
 ###                                             .Build();
 
 ### List List=StudentModel.Select(sb); // This will give you all the records with ID > 4 from StudentModel table.
