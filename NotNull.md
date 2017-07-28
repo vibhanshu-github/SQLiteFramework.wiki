@@ -31,8 +31,6 @@ Remember that in C# all reference type has null as its default value, so make su
         //Since the Object are being created Using Reflection a Default Constructor in Required.
         public StudentModel() { }
     }
-
-}
 ```
 
 **Important Note:**
