@@ -81,8 +81,8 @@ SelectionBuilder class provides you a set of method to build complicated and adv
 * ### IsLessThanEqualsTo(string) 
 * ### IsEqualsTo(string) 
 * ### IsNotEqualsTo(string) 
-* ### IsCaseEqualsTo(string) //For String Comparison 
-* ### IsCaseNotEqualsTo(string) //For String Comparison 
+* ### IsCaseEqualsTo(string) //For Case-sensitive String Comparison 
+* ### IsCaseNotEqualsTo(string) //For Case-sensitive String Comparison 
 * ### IsGreaterThan(string) 
 * ### IsGreaterThanEqualsTo(string) 
 * ### And(string) 
