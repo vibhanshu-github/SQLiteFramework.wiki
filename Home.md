@@ -3,7 +3,7 @@ Welcome to **SQLiteFramework** Wiki!
 Create Databases and Tables dynamically just by extending SQLiteModel class and applying proper Attributes. No query Generation Whatsoever. It uses MVC Architecture based Approach, And provides a effective way to create persistent Models.
 
 # Documentation
-    # Namespaces:
+* Namespaces
     * SQLiteFramework
     
     # Class Hierarchy
