@@ -37,6 +37,4 @@ Properties marked with AutoIncrement must be of Numeric type i.e
         //Since the Object are being created Using Reflection a Default Constructor in Required.
         public StudentModel() { }
     }
-
-}
 ```
