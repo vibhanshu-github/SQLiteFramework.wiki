@@ -30,8 +30,6 @@ When a property is marked with PrimaryKey Attribute, SQLiteFramework take precau
         //Since the Object are being created Using Reflection a Default Constructor in Required.
         public StudentModel() { }
     }
-
-}
 ```
 
 **Important Note:** 
