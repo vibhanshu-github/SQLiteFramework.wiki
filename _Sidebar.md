@@ -1,7 +1,6 @@
-
 # Documentation
 
-    # Namespaces:
+* Namespaces
     * SQLiteFramework
     
     # Class Hierarchy
