@@ -1,22 +1,22 @@
 # Documentation
-# Namespaces:
-* SQLiteFramework
-
-# Class Hierarchy
-* private
-* protected
-* public
-    * SQLiteModel
-        * Private        
-        * Protected
-            * Adapter
-        * Public
-            * Conditions
-            * SelectionBuilder
-    ### Atrributes
-    * [Field](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Field/)
-    * [PrimaryKey](https://github.com/vibhanshu-github/SQLiteFramework/wiki/PrimaryKey/)
-    * [Unique](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Unique/)
-    * [NotNull](https://github.com/vibhanshu-github/SQLiteFramework/wiki/NotNull/)
-    * [AutoIncrement](https://github.com/vibhanshu-github/SQLiteFramework/wiki/AutoIncrement/)
-    * [Default](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Default/)
+    # Namespaces:
+    * SQLiteFramework
+    
+    # Class Hierarchy
+    * private
+    * protected
+    * public
+        * [SQLiteModel](https://github.com/vibhanshu-github/SQLiteFramework/wiki/SQLiteModel/)
+            * Private        
+            * Protected
+                * [Adapter](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Adapter/)
+            * Public
+                * [Conditions](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Conditions/)
+                * [SelectionBuilder](https://github.com/vibhanshu-github/SQLiteFramework/wiki/SelectionBuilder/)
+        ### Atrributes
+        * [Field](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Field/)
+        * [PrimaryKey](https://github.com/vibhanshu-github/SQLiteFramework/wiki/PrimaryKey/)
+        * [Unique](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Unique/)
+        * [NotNull](https://github.com/vibhanshu-github/SQLiteFramework/wiki/NotNull/)
+        * [AutoIncrement](https://github.com/vibhanshu-github/SQLiteFramework/wiki/AutoIncrement/)
+        * [Default](https://github.com/vibhanshu-github/SQLiteFramework/wiki/Default/)
