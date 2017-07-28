@@ -13,13 +13,13 @@ SQLiteModel class contains all the required methods and properties that you requ
 # Content of SQLiteModel class
 * SQLiteModel
     * Fields
-        * ID
+        * ID:ulong
     * Properties
-        * IsDisposed
+        * IsDisposed:bool
     * Mehods
         * Non-Static
             * Update():bool
-            * Delete()
+            * Delete():bool
         * Static
             * UseDatabase(string database):void
             * Insert(object This, bool CreateNew = false):bool
