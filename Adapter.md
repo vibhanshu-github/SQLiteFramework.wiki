@@ -13,9 +13,9 @@ If you want to Create a connection with a different database then sqlite you can
 # Content of SQLiteModel class
 * SQLiteModel
     * Fields
-        * _Database
+        * _Database:string
     * Properties
-        * IsDisposed
+        * IsDisposed:bool
     * Mehods
         * Non-Static
             * SetConnection():void
