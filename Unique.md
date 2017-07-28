@@ -34,8 +34,6 @@ When a property is marked with Unique Attribute, SQLiteFramework takes precautio
         //Since the Object are being created Using Reflection a Default Constructor in Required.
         public StudentModel() { }
     }
-
-}
 ```
 
 **Important Note:**
