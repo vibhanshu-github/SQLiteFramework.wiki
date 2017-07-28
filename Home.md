@@ -55,6 +55,7 @@ Step 4: Create Another Class MainProgram.cs
 ###     {
 ###         public static void Main(String[] args)
 ###         {
+###              StudentModel.UseDatabase("StudentDB");
 ###             StudentModel Someone = new StudentModel(); Someone.Name = "Someone"; Someone.Age = 30; Someone.PhoneNumber = (ulong)new Random().Next(); bool status = StudentModel.Insert(Someone); this.Grid.DataContext = Someone; if (status)
 ###             {
 ###                 List list = StudentModel.All(); foreach (StudentModel item in list)
