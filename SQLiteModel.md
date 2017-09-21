@@ -16,7 +16,7 @@ SQLiteModel class contains all the required methods and properties that you requ
         * ID:ulong
     * Properties
         * IsDisposed:bool
-    * Mehods
+    * Methods
         * Non-Static
             * Update():bool
             * Delete():bool
